@@ -1,0 +1,10 @@
+{
+  "name": "js-work",
+  "version": "1.0.0",
+  "description": "Небольшие задачи на JavaScript с решениями и тестами",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}
