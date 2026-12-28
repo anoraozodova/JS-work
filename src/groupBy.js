@@ -1,0 +1,10 @@
+/** Группирует элементы по ключу, который возвращает getKey. */
+export function groupBy(items, getKey) {
+  const groups = new Map();
+  for (const item of items) {
+    const key = getKey(item);
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key).push(item);
+  }
+  return groups;
+}
