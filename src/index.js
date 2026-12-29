@@ -8,6 +8,7 @@ export { isBalanced } from './isBalanced.js';
 export { isPalindrome } from './isPalindrome.js';
 export { median } from './median.js';
 export { memoize } from './memoize.js';
+export { pick } from './pick.js';
 export { pluralize } from './pluralize.js';
 export { range } from './range.js';
 export { retry } from './retry.js';
