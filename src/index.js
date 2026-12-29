@@ -7,6 +7,7 @@ export { formatDuration } from './formatDuration.js';
 export { groupBy } from './groupBy.js';
 export { isBalanced } from './isBalanced.js';
 export { isPalindrome } from './isPalindrome.js';
+export { mapLimit } from './mapLimit.js';
 export { median } from './median.js';
 export { memoize } from './memoize.js';
 export { pick } from './pick.js';
