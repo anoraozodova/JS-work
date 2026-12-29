@@ -8,3 +8,4 @@ export { isPalindrome } from './isPalindrome.js';
 export { memoize } from './memoize.js';
 export { pluralize } from './pluralize.js';
 export { retry } from './retry.js';
+export { throttle } from './throttle.js';
