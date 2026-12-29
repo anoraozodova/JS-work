@@ -5,6 +5,7 @@ export { flatten } from './flatten.js';
 export { groupBy } from './groupBy.js';
 export { isBalanced } from './isBalanced.js';
 export { isPalindrome } from './isPalindrome.js';
+export { median } from './median.js';
 export { memoize } from './memoize.js';
 export { pluralize } from './pluralize.js';
 export { range } from './range.js';
