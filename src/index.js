@@ -7,6 +7,7 @@ export { isBalanced } from './isBalanced.js';
 export { isPalindrome } from './isPalindrome.js';
 export { memoize } from './memoize.js';
 export { pluralize } from './pluralize.js';
+export { range } from './range.js';
 export { retry } from './retry.js';
 export { slugify } from './slugify.js';
 export { throttle } from './throttle.js';
