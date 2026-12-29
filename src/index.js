@@ -1,5 +1,6 @@
 export { binarySearch } from './binarySearch.js';
 export { chunk } from './chunk.js';
+export { countWords } from './countWords.js';
 export { debounce } from './debounce.js';
 export { flatten } from './flatten.js';
 export { groupBy } from './groupBy.js';
