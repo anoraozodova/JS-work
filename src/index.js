@@ -22,6 +22,7 @@ export { slugify } from './slugify.js';
 export { sortBy } from './sortBy.js';
 export { sum } from './sum.js';
 export { throttle } from './throttle.js';
+export { toRoman } from './toRoman.js';
 export { transliterate } from './transliterate.js';
 export { truncate } from './truncate.js';
 export { unique } from './unique.js';
