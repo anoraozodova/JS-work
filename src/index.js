@@ -18,6 +18,7 @@ export { pluralize } from './pluralize.js';
 export { range } from './range.js';
 export { retry } from './retry.js';
 export { slugify } from './slugify.js';
+export { sortBy } from './sortBy.js';
 export { sum } from './sum.js';
 export { throttle } from './throttle.js';
 export { transliterate } from './transliterate.js';
