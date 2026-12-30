@@ -5,6 +5,7 @@ export { countWords } from './countWords.js';
 export { debounce } from './debounce.js';
 export { flatten } from './flatten.js';
 export { formatDuration } from './formatDuration.js';
+export { gcd } from './gcd.js';
 export { groupBy } from './groupBy.js';
 export { isBalanced } from './isBalanced.js';
 export { isPalindrome } from './isPalindrome.js';
