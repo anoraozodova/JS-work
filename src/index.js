@@ -1,3 +1,4 @@
+export { EventEmitter } from './EventEmitter.js';
 export { LruCache } from './LruCache.js';
 export { binarySearch } from './binarySearch.js';
 export { chunk } from './chunk.js';
