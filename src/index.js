@@ -10,6 +10,7 @@ export { isPalindrome } from './isPalindrome.js';
 export { mapLimit } from './mapLimit.js';
 export { median } from './median.js';
 export { memoize } from './memoize.js';
+export { omit } from './omit.js';
 export { pick } from './pick.js';
 export { pluralize } from './pluralize.js';
 export { range } from './range.js';
