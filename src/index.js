@@ -3,6 +3,7 @@ export { chunk } from './chunk.js';
 export { clamp } from './clamp.js';
 export { countWords } from './countWords.js';
 export { debounce } from './debounce.js';
+export { deepEqual } from './deepEqual.js';
 export { flatten } from './flatten.js';
 export { formatDuration } from './formatDuration.js';
 export { gcd } from './gcd.js';
