@@ -10,6 +10,7 @@ export { deepEqual } from './deepEqual.js';
 export { escapeHtml } from './escapeHtml.js';
 export { flatten } from './flatten.js';
 export { formatDuration } from './formatDuration.js';
+export { fromRoman } from './fromRoman.js';
 export { gcd } from './gcd.js';
 export { getPath } from './getPath.js';
 export { groupBy } from './groupBy.js';
