@@ -11,6 +11,7 @@ export { escapeHtml } from './escapeHtml.js';
 export { flatten } from './flatten.js';
 export { formatDuration } from './formatDuration.js';
 export { gcd } from './gcd.js';
+export { getPath } from './getPath.js';
 export { groupBy } from './groupBy.js';
 export { isBalanced } from './isBalanced.js';
 export { isPalindrome } from './isPalindrome.js';
