@@ -4,6 +4,7 @@ export { binarySearch } from './binarySearch.js';
 export { capitalize } from './capitalize.js';
 export { chunk } from './chunk.js';
 export { clamp } from './clamp.js';
+export { closestMatch } from './closestMatch.js';
 export { countWords } from './countWords.js';
 export { debounce } from './debounce.js';
 export { deepEqual } from './deepEqual.js';
