@@ -1,6 +1,7 @@
 export { EventEmitter } from './EventEmitter.js';
 export { LruCache } from './LruCache.js';
 export { binarySearch } from './binarySearch.js';
+export { capitalize } from './capitalize.js';
 export { chunk } from './chunk.js';
 export { clamp } from './clamp.js';
 export { countWords } from './countWords.js';
