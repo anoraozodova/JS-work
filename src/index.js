@@ -31,6 +31,7 @@ export { pluralize } from './pluralize.js';
 export { primesUpTo } from './primesUpTo.js';
 export { range } from './range.js';
 export { retry } from './retry.js';
+export { shortestPath } from './shortestPath.js';
 export { shuffle } from './shuffle.js';
 export { slugify } from './slugify.js';
 export { sortBy } from './sortBy.js';
