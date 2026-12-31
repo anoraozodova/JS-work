@@ -6,6 +6,7 @@ export { chunk } from './chunk.js';
 export { clamp } from './clamp.js';
 export { closestMatch } from './closestMatch.js';
 export { countWords } from './countWords.js';
+export { daysBetween } from './daysBetween.js';
 export { debounce } from './debounce.js';
 export { deepEqual } from './deepEqual.js';
 export { escapeHtml } from './escapeHtml.js';
