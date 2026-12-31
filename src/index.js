@@ -20,6 +20,7 @@ export { memoize } from './memoize.js';
 export { omit } from './omit.js';
 export { partition } from './partition.js';
 export { pick } from './pick.js';
+export { pipe } from './pipe.js';
 export { pluralize } from './pluralize.js';
 export { range } from './range.js';
 export { retry } from './retry.js';
