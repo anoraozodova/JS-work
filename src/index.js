@@ -36,6 +36,7 @@ export { sum } from './sum.js';
 export { throttle } from './throttle.js';
 export { toRoman } from './toRoman.js';
 export { transliterate } from './transliterate.js';
+export { transpose } from './transpose.js';
 export { truncate } from './truncate.js';
 export { unique } from './unique.js';
 export { withTimeout } from './withTimeout.js';
