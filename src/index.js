@@ -1,5 +1,6 @@
 export { EventEmitter } from './EventEmitter.js';
 export { LruCache } from './LruCache.js';
+export { PriorityQueue } from './PriorityQueue.js';
 export { binarySearch } from './binarySearch.js';
 export { capitalize } from './capitalize.js';
 export { chunk } from './chunk.js';
