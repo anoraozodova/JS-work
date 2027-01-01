@@ -11,6 +11,7 @@ export { daysBetween } from './daysBetween.js';
 export { debounce } from './debounce.js';
 export { deepEqual } from './deepEqual.js';
 export { escapeHtml } from './escapeHtml.js';
+export { fibonacci } from './fibonacci.js';
 export { flatten } from './flatten.js';
 export { formatDuration } from './formatDuration.js';
 export { fromRoman } from './fromRoman.js';
