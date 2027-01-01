@@ -51,4 +51,5 @@ export { transpose } from './transpose.js';
 export { truncate } from './truncate.js';
 export { unique } from './unique.js';
 export { withTimeout } from './withTimeout.js';
+export { wrapText } from './wrapText.js';
 export { zip } from './zip.js';
