@@ -18,6 +18,7 @@ export { formatDuration } from './formatDuration.js';
 export { fromRoman } from './fromRoman.js';
 export { gcd } from './gcd.js';
 export { getPath } from './getPath.js';
+export { groupAnagrams } from './groupAnagrams.js';
 export { groupBy } from './groupBy.js';
 export { isBalanced } from './isBalanced.js';
 export { isPalindrome } from './isPalindrome.js';
