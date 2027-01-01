@@ -6,6 +6,7 @@ export { capitalize } from './capitalize.js';
 export { chunk } from './chunk.js';
 export { clamp } from './clamp.js';
 export { closestMatch } from './closestMatch.js';
+export { combinations } from './combinations.js';
 export { countWords } from './countWords.js';
 export { daysBetween } from './daysBetween.js';
 export { debounce } from './debounce.js';
