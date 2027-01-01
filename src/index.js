@@ -32,6 +32,7 @@ export { mapLimit } from './mapLimit.js';
 export { median } from './median.js';
 export { memoize } from './memoize.js';
 export { mergeSort } from './mergeSort.js';
+export { minCoins } from './minCoins.js';
 export { omit } from './omit.js';
 export { partition } from './partition.js';
 export { permutations } from './permutations.js';
