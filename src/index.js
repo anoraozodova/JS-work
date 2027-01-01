@@ -25,6 +25,7 @@ export { levenshtein } from './levenshtein.js';
 export { mapLimit } from './mapLimit.js';
 export { median } from './median.js';
 export { memoize } from './memoize.js';
+export { mergeSort } from './mergeSort.js';
 export { omit } from './omit.js';
 export { partition } from './partition.js';
 export { pick } from './pick.js';
