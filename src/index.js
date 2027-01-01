@@ -22,6 +22,7 @@ export { getPath } from './getPath.js';
 export { groupAnagrams } from './groupAnagrams.js';
 export { groupBy } from './groupBy.js';
 export { isBalanced } from './isBalanced.js';
+export { isLuhnValid } from './isLuhnValid.js';
 export { isPalindrome } from './isPalindrome.js';
 export { lcm } from './lcm.js';
 export { levenshtein } from './levenshtein.js';
