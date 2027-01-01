@@ -19,6 +19,7 @@ export { getPath } from './getPath.js';
 export { groupBy } from './groupBy.js';
 export { isBalanced } from './isBalanced.js';
 export { isPalindrome } from './isPalindrome.js';
+export { lcm } from './lcm.js';
 export { levenshtein } from './levenshtein.js';
 export { mapLimit } from './mapLimit.js';
 export { median } from './median.js';
