@@ -2,6 +2,7 @@ export { EventEmitter } from './EventEmitter.js';
 export { LruCache } from './LruCache.js';
 export { PriorityQueue } from './PriorityQueue.js';
 export { binarySearch } from './binarySearch.js';
+export { caesar } from './caesar.js';
 export { capitalize } from './capitalize.js';
 export { chunk } from './chunk.js';
 export { clamp } from './clamp.js';
