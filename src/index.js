@@ -28,6 +28,7 @@ export { memoize } from './memoize.js';
 export { mergeSort } from './mergeSort.js';
 export { omit } from './omit.js';
 export { partition } from './partition.js';
+export { permutations } from './permutations.js';
 export { pick } from './pick.js';
 export { pipe } from './pipe.js';
 export { pluralize } from './pluralize.js';
