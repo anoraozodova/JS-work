@@ -18,3 +18,14 @@ test('соблюдает лимит и порядок результатов', a
 test('пробрасывает ошибку', async () => {
   await assert.rejects(mapLimit([1], 1, async () => { throw new Error('сбой'); }), /сбой/);
 });
+
+test('после ошибки не начинает новые задачи', async () => {
+  const started = [];
+  await assert.rejects(mapLimit([1, 2, 3, 4], 2, async (n) => {
+    started.push(n);
+    if (n === 1) throw new Error('сбой');
+    await new Promise((resolve) => setTimeout(resolve, 2));
+  }), /сбой/);
+  await new Promise((resolve) => setTimeout(resolve, 20));
+  assert.deepEqual(started, [1, 2]);
+});
