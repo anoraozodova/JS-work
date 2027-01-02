@@ -54,6 +54,7 @@ export { slugify } from './slugify.js';
 export { sortBy } from './sortBy.js';
 export { sum } from './sum.js';
 export { throttle } from './throttle.js';
+export { toCsv } from './toCsv.js';
 export { toRoman } from './toRoman.js';
 export { transliterate } from './transliterate.js';
 export { transpose } from './transpose.js';
