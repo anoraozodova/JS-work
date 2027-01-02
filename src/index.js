@@ -37,6 +37,7 @@ export { median } from './median.js';
 export { memoize } from './memoize.js';
 export { mergeSort } from './mergeSort.js';
 export { minCoins } from './minCoins.js';
+export { movingAverage } from './movingAverage.js';
 export { omit } from './omit.js';
 export { once } from './once.js';
 export { parseCsv } from './parseCsv.js';
