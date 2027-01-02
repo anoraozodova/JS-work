@@ -24,6 +24,7 @@ export { gcd } from './gcd.js';
 export { getPath } from './getPath.js';
 export { groupAnagrams } from './groupAnagrams.js';
 export { groupBy } from './groupBy.js';
+export { hexToRgb } from './hexToRgb.js';
 export { isBalanced } from './isBalanced.js';
 export { isLuhnValid } from './isLuhnValid.js';
 export { isPalindrome } from './isPalindrome.js';
