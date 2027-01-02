@@ -58,6 +58,7 @@ export { sum } from './sum.js';
 export { throttle } from './throttle.js';
 export { toCsv } from './toCsv.js';
 export { toRoman } from './toRoman.js';
+export { topologicalSort } from './topologicalSort.js';
 export { transliterate } from './transliterate.js';
 export { transpose } from './transpose.js';
 export { truncate } from './truncate.js';
