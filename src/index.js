@@ -33,6 +33,7 @@ export { kebabCase } from './kebabCase.js';
 export { lcm } from './lcm.js';
 export { levenshtein } from './levenshtein.js';
 export { mapLimit } from './mapLimit.js';
+export { maxSubarray } from './maxSubarray.js';
 export { median } from './median.js';
 export { memoize } from './memoize.js';
 export { mergeSort } from './mergeSort.js';
