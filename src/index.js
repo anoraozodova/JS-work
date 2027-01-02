@@ -39,6 +39,7 @@ export { mergeSort } from './mergeSort.js';
 export { minCoins } from './minCoins.js';
 export { omit } from './omit.js';
 export { once } from './once.js';
+export { parseCsv } from './parseCsv.js';
 export { partition } from './partition.js';
 export { permutations } from './permutations.js';
 export { pick } from './pick.js';
