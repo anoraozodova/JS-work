@@ -26,6 +26,7 @@ export { groupBy } from './groupBy.js';
 export { isBalanced } from './isBalanced.js';
 export { isLuhnValid } from './isLuhnValid.js';
 export { isPalindrome } from './isPalindrome.js';
+export { kebabCase } from './kebabCase.js';
 export { lcm } from './lcm.js';
 export { levenshtein } from './levenshtein.js';
 export { mapLimit } from './mapLimit.js';
