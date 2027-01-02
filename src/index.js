@@ -55,6 +55,7 @@ export { shortestPath } from './shortestPath.js';
 export { shuffle } from './shuffle.js';
 export { slugify } from './slugify.js';
 export { sortBy } from './sortBy.js';
+export { spiral } from './spiral.js';
 export { sum } from './sum.js';
 export { throttle } from './throttle.js';
 export { toCsv } from './toCsv.js';
